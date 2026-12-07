@@ -28,7 +28,9 @@ IBM HR Analytics Employee Attrition & Performance.
 
 ## Dashboard publicado
 
-Pendiente de publicación en Streamlit Community Cloud.
+## Dashboard publicado
+
+[Acceder al dashboard en Streamlit Community Cloud](https://tarea-final-santiago-lopez-programacion-de-datos-hudxz7px9vsbw.streamlit.app/)
 
 ## Principales hallazgos
 
